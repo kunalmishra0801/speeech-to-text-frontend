@@ -1,12 +1,66 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+# 📄 Frontend README (`frontend/README.md`)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```markdown
+# 🎤 Speech-to-Text Frontend (React + Tailwind)
 
-## Expanding the ESLint configuration
+This is the frontend for the **Speech-to-Text App**.  
+It allows users to **register, login, record or upload audio, view live transcription, and manage history**.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🚀 Features
+- 🔐 User authentication (login/register)
+- 🎙 Record audio directly in browser
+- 📂 Upload audio files
+- ✍️ Display transcription results
+- 📜 View & manage history of transcriptions
+- 🎨 Beautiful UI with Tailwind CSS
+
+---
+
+## 🛠 Tech Stack
+- **React**
+- **Tailwind CSS**
+- **Axios**
+- **Vite**
+
+---
+
+## ⚡ Setup Instructions
+
+### 1. Clone Repository
+```bash
+git clone https://github.com/yourusername/speech-to-text-frontend.git
+cd speech-to-text-frontend
+
+
+2. Install Dependencies
+  npm install
+
+
+3. Configure Backend URL
+
+    Check App.jsx or API service file, update the backend URL if needed:
+
+    const API_URL = "http://localhost:5000";
+
+
+4. Run Frontend
+   npm run dev
+
+
+Frontend runs at: http://localhost:5173
+
+
+📌 Folder Structure
+frontend/
+│── src/
+│   ├── components/   # Reusable UI components
+│   ├── pages/        # Login, Register, Dashboard
+│   ├── App.jsx       # Main app
+│── public/
+│── package.json
+│── README.md
